@@ -223,6 +223,8 @@ require (
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
 
+replace github.com/grpc-ecosystem/grpc-gateway/v2 => github.com/grpc-ecosystem/grpc-gateway/v2 v2.29.0
+
 replace github.com/klauspost/compress => github.com/klauspost/compress v1.20.2
 
 replace go.opentelemetry.io/otel/trace => go.opentelemetry.io/otel/trace v1.47.0
