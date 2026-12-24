@@ -216,6 +216,8 @@ require (
 
 replace github.com/DataDog/dd-trace-go/v2 => github.com/DataDog/dd-trace-go/v2 v2.8.1
 
+replace github.com/grpc-ecosystem/grpc-gateway/v2 => github.com/grpc-ecosystem/grpc-gateway/v2 v2.29.0
+
 replace github.com/klauspost/compress => github.com/klauspost/compress v1.20.2
 
 replace github.com/quic-go/quic-go => github.com/quic-go/quic-go v0.59.1
