@@ -40,7 +40,7 @@ require (
 	golang.org/x/crypto v0.60.0
 	golang.org/x/sys v0.50.0
 	google.golang.org/api v0.264.0
-	google.golang.org/grpc v1.79.3
+	google.golang.org/grpc v1.80.0
 	google.golang.org/protobuf v1.36.11
 	k8s.io/api v0.34.1
 	k8s.io/apimachinery v0.35.1
@@ -204,6 +204,8 @@ require (
 )
 
 replace github.com/DataDog/dd-trace-go/v2 => github.com/DataDog/dd-trace-go/v2 v2.8.1
+
+replace github.com/grpc-ecosystem/grpc-gateway/v2 => github.com/grpc-ecosystem/grpc-gateway/v2 v2.29.0
 
 replace github.com/klauspost/compress => github.com/klauspost/compress v1.20.2
 
