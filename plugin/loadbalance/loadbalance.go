@@ -25,7 +25,8 @@ func (r *LoadBalanceResponseWriter) WriteMsg(res *dns.Msg) error {
 		return r.ResponseWriter.WriteMsg(res)
 	}
 
-	return r.ResponseWriter.WriteMsg(r.shuffle(res))
+	response := shuffle(r.shuffle, res)
+	return r.ResponseWriter.WriteMsg(response)
 }
 
 func randomShuffle(res *dns.Msg) *dns.Msg {
